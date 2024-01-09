@@ -1,6 +1,7 @@
 Hi all, here are ideas to create more professional portfolio for myself. 
 
-## Frontend 
+### Frontend 
+- [business-card](business-card)
 - [UI/UX Design](uiux)
 - Tech stack
 
